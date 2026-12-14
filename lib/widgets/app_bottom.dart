@@ -1,4 +1,3 @@
-
 import 'package:flutter/material.dart';
 import '../theme/app_theme.dart';
 
@@ -22,15 +21,20 @@ class AppBottomNavigation extends StatelessWidget {
       destinations: const [
         NavigationDestination(
           icon: Icon(Icons.home_outlined),
-          selectedIcon: Icon(
-            Icons.home,
-            color: AppTheme.primaryColor,
-          ),
+          selectedIcon: Icon(Icons.home, color: AppTheme.primaryColor),
           label: 'Trang chủ',
         ),
         NavigationDestination(
           icon: Icon(Icons.search),
           label: 'Tìm kiếm',
+        ),
+        NavigationDestination(
+          icon: Icon(Icons.chat_bubble_outline),
+          selectedIcon: Icon(
+            Icons.chat_bubble,
+            color: AppTheme.primaryColor,
+          ),
+          label: 'Tin nhắn',
         ),
         NavigationDestination(
           icon: Icon(Icons.add_circle_outline),
