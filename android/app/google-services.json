@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "491466116086",
+    "project_id": "secondhandmarket-5a11d",
+    "storage_bucket": "secondhandmarket-5a11d.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:491466116086:android:cd24d8b82b3accf48155d7",
+        "android_client_info": {
+          "package_name": "com.example.secondhand_market"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCyPE2wlJ4JDA8tUugI8RmpxZcBrs7gvHw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

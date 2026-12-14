@@ -1,0 +1,53 @@
+
+import '../models/listing.dart';
+
+final List<Listing> mockListings = [
+  Listing(
+    id: '1',
+    title: 'Laptop Dell Inspiron 15',
+    price: 5500000,
+    category: 'Điện tử',
+    description: 'Laptop cũ, hoạt động tốt, phù hợp học tập.',
+    imageUrl: '',
+    location: 'Phan Rang',
+    sellerId: 'user_1',
+    sellerName: 'Nguyễn Văn A',
+    createdAt: DateTime.now(),
+  ),
+  Listing(
+    id: '2',
+    title: 'Tai nghe Sony',
+    price: 1200000,
+    category: 'Điện tử',
+    description: 'Tai nghe còn sử dụng tốt.',
+    imageUrl: '',
+    location: 'Nha Trang',
+    sellerId: 'user_2',
+    sellerName: 'Trần Văn B',
+    createdAt: DateTime.now(),
+  ),
+  Listing(
+    id: '3',
+    title: 'Áo khoác thời trang',
+    price: 250000,
+    category: 'Thời trang',
+    description: 'Áo khoác đã qua sử dụng, còn đẹp.',
+    imageUrl: '',
+    location: 'Đà Lạt',
+    sellerId: 'user_3',
+    sellerName: 'Lê Thị C',
+    createdAt: DateTime.now(),
+  ),
+  Listing(
+    id: '4',
+    title: 'Bàn học gỗ',
+    price: 700000,
+    category: 'Gia dụng',
+    description: 'Bàn học gỗ chắc chắn.',
+    imageUrl: '',
+    location: 'Phan Rang',
+    sellerId: 'user_4',
+    sellerName: 'Phạm Văn D',
+    createdAt: DateTime.now(),
+  ),
+];
